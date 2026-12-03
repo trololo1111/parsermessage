@@ -1,0 +1,7 @@
+# Публикуемые файлы проекта
+*
+!.gitignore
+!README.md
+!main.py
+!requirements.txt
+!telegram_config.example.json
